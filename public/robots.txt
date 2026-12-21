@@ -15,7 +15,6 @@ Disallow: /api/
 Disallow: /private/
 Disallow: /tmp/
 
-Sitemap: https://example.com/sitemap1.xml
 Sitemap: https://example.com/sitemap2.xml
 Sitemap: https://example.com/sitemap3.xml
 Sitemap: https://example.com/sitemap4.xml
@@ -24,3 +23,4 @@ Sitemap: https://example.com/sitemap6.xml
 Sitemap: https://example.com/sitemap7.xml
 Sitemap: https://example.com/sitemap8.xml
 Sitemap: https://example.com/sitemap9.xml
+Sitemap: https://example.com/sitemap1.xml
